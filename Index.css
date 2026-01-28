@@ -1,0 +1,765 @@
+body{
+    /* background-color: #333; */
+    color: #38121F;
+    font-family: sans-serif;
+    margin: 0;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+}
+.menu-bar{
+    display: flex;
+    position: fixed;
+    overflow: hidden;
+    position: fixed;        
+    top: 0;                  
+    width: 100%;             
+    z-index: 999;  
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    vertical-align: middle;
+    padding: 9px 16px;
+    align-items: center;
+    background-color: white;
+    /* height: 60px; */
+    box-shadow: 1px 1px 14px #333;
+}
+hr{
+    border: none;
+    border-top: 1px solid black;
+    width: 95%;
+}
+.logo-icon{
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+    border: 1px solid #e2e2e2;
+    width: 50px;
+    height: 50px;
+    text-align: center;
+    /* justify-content: center; */
+    border-radius:25px ;
+    font-style: italic;
+
+}
+.menu-bar-buttons{
+    padding-left: 100px;
+    margin-right: 20px;
+
+}
+.menu-bar-buttons, .xv, .colors{
+    /* height: 20px; */
+    padding: 10px 10px;
+    /* width: 10px; */
+    background-color: white;
+    color: #38121F;
+    border: 0px;
+    font-size: 14px;
+    font-weight: lighter;
+    cursor: pointer;
+
+}
+.colors{
+    width: 130px;
+    border-radius: 25px;
+    background-color: #38121F;
+    color: #faf8f8;
+    
+}
+
+.care-lifeLong{
+  width: 100%;
+  height: 100vh;
+  background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("Website_SpeciesPage_MountainGorilla01_Hero.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.text-lines{
+    margin-top: 42vh;
+    padding-left: 10px;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+h1{
+    font-size: 100px;
+    margin-bottom: 0;
+}
+h5{
+    font-style: italic;
+}
+span{
+    font-style: italic;
+    font-weight: lighter;
+}
+
+.more-time{
+    flex-direction: row;
+    padding: 30px;
+    display: flex;
+}
+
+.photo-more-life{
+    padding: 20px;
+    height: 100vh;
+    width: 50%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(portrait-smiling-young-man_1268-21877.avif);
+}
+.right-side-more-life{
+    background-color: #fcfafa;
+    color: #38121F;
+    padding: 20px;
+    height: 100;
+    width: 50%;
+    justify-content: center;
+}
+.right-side-more-life-child{
+    padding: 100px;
+    justify-content: center;
+}
+.right-side-more-life-p1{
+    font-size: 50px;
+    margin-bottom: 0;
+}
+.right-side-more-life-p2{
+    margin-top: 15px;
+}
+.right-side-more-life-p2, .right-side-more-life-p1{
+    width: 350px;
+}
+
+.learn-more-button{
+    width: 130px;
+    padding: 10px 10px;
+    border-radius: 25px;
+    border: 1px solid  #38121F;
+    background-color: transparent;
+    cursor: pointer;
+    
+}
+.Step4{
+    /* background-color: #38121F; */
+    margin-bottom: 60px;
+}
+.steps3-4steps{
+    /* background-color: #5c5151; */
+    margin-bottom: 0;
+    padding: 2px;
+    text-align: center;
+    font-size: 85px;
+
+}
+.Signup-form{
+    /* background-color: #962525; */
+    margin-top: 0;
+    margin-bottom: 0;
+    padding: 9px;
+    height: 50vh;
+    display: flex;
+    flex-direction: row;
+}
+.Signup-part1{
+    width: 700px;
+}
+.p01{
+    padding: 9px;
+    width: 49px;
+    border-radius: 25px;
+    text-align: center;
+    color: #000;
+    background-color:#DCE2EE;
+}
+.Signup-part2{
+    display:flex ;
+}
+.Signup-Prepare{
+    width: 50%;
+    padding-right: 80px;
+}
+.Signup-part2-p1{
+    font-weight: bold;
+    font-size: 30px;
+}
+.Signup-part2-p2{
+    font-size: 17px;
+    
+}
+.Signup-part2-p3{
+    margin-top: 100px;
+    font-size: 15px;
+}
+.Signup-photo{
+    width: 600px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(Endangered\ Mountain\ Gorilla\ \ Taken\ at\ Bwindi….jpeg);
+}
+.Ensuring{
+    width: 100%;
+    height: 80vh;
+    padding: 0;
+    
+}
+.Ensuring-health{
+    text-align: center;
+    margin-bottom: 0;
+    margin-top: 0;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    justify-items: center;
+}
+.Ensuring-health-texts{
+    font-size: 40px;
+    font-weight: bolder;
+    padding: 0;
+}
+.Ensuring-texts{
+    margin-top: 60px; 
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    justify-content: space-between;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+.Ensuring-texts-1, .Ensuring-texts-2, .Ensuring-texts-3{
+    width: 350px;
+    height: 250px;
+    border-radius: 15px;
+    
+    border: 1px solid #38121F;
+}
+.header1, .header2, .header3{
+    font-size: 20px;
+    font-weight: bold;
+    padding-left: 35px;
+    padding-top: 30px;
+}
+.para1, .para2, .para3{
+    width: 300px;
+    padding-left: 35px;
+}
+.PhotoBG{
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(Website_SpeciesPage_MountainGorilla01_Hero.jpg); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center; 
+}
+.About-the-protocal{
+    width: 180px;
+    margin-top: 30px;
+    padding: 15px 16px;
+    border-radius: 30px;
+    background-color: #38121F;
+    color: #faf8f8;
+    border: 0;
+}
+.photo-more-life2{
+    padding: 20px;
+    height: 100vh;
+    width: 50%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(_\ \(5\).jpeg);
+}
+.Happy-pets{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    /* background-color: #3812; */
+    /* padding: 30px; */
+    gap: 20px;
+}
+.Happy-pets-part1, .Happy-pets-part2, .Happy-pets-part3, .Happy-pets-part4{
+    width: 250px;
+    height: 40vh;
+    padding: 20px;
+    border: 1px solid #cee0eb;
+    border-radius: 9px;
+}
+.Happy-pets-para{
+    font-size: 40px;
+}
+.Happy-pets-part2{
+    background-color: #F7F6F4;
+}
+.Happy-pets-part3{
+    background-color: #D6E1FC;
+}
+.Happy-pets-part4{
+    background-color: #F6F0E4;
+}
+.Happy-pets-part1-p1{
+    font-size: 20px;
+    font-weight: bold;
+
+}
+.Happy-pets-part2-p2{
+    font-size: 15px;
+    margin-top: 150px;
+} 
+.Happy-pets-part3-p3{
+    vertical-align: bottom;
+}
+.Read-Our{
+    background-color: #e2e2e2;
+}
+.Read-Our-part1{
+    text-align: center;
+
+}
+.Read-Our-para{
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+.Read-Our-button{
+    padding: 9px 15px;
+    border-radius: 25px;
+    border: none;
+    background-color: #38121F;
+    color: white;
+    margin-top: 20px;
+}
+.Read-Our-part2{
+    margin-bottom: 20px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Read-Our-photo{
+    width: 48%;
+    height: 70vh;
+    margin-top: 50px;
+    background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(_\ \(5\).jpeg);
+}
+.Read-Our-life-side{
+    width: 48%;
+    margin-left: 15px;
+    height: 70vh;
+    margin-top: 20px;
+}
+.Read-Our-life-sideUpA{
+    background-color: #F6F0E4;
+    height: 34vh;
+}
+.Read-Our-life-sideUpB{
+    background-color: #D6E1FC;
+    height: 34vh;
+    margin-top: 15px;
+}
+.Read-Our-life-sideUpAl-P{
+    font-size: small;
+    padding: 20px;
+}
+.Read-Our-life-sideUpAl-P2{
+    width: 400px;
+    font-size: 15px;
+    padding-left: 20px;
+    margin-top: 80px;
+}
+.Read-Our-life-sideUpAl-button{
+    margin-left: 20px;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+.Read-Our-life-sideUpB{
+    display: flex;
+    height: 34vh;
+}
+.Read-Our-life-sideUpBl{
+    width: 50%;
+}
+.Read-Our-life-sideUpBl-P{
+    font-size: small;
+    padding: 20px;
+}
+.Read-Our-life-sideUpBl-P2{
+    width: 230px;
+    font-size: 15px;
+    padding-left: 20px;
+    margin-top: 70px;
+}
+.Read-Our-life-sideUpBl-button{
+    margin-left: 20px;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.Read-Our-life-sideUpBr{
+    background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(_\ \(5\).jpeg);
+    width: 50%;
+}
+.Dog {
+    display: flex;
+    flex-direction: column;   /* stack items vertically */
+    align-items: center;      /* center horizontally */
+}
+
+.Dog-photo {
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(_\ \(5\).jpeg);         /* example */
+    margin: 15px 0;
+    margin-bottom: 20px;
+}
+.Dog-title{
+    font-size: 50px;
+    text-align: center;
+    font-weight: bold;
+}
+.Dog-buttons{
+    margin-bottom: 60px;
+}
+.Dog-buttons-l, .Dog-buttons-r{
+    background-color: transparent;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+
+}
+.Dog-buttons-l{
+    font-weight: bold;
+    font-size: 32px;
+    color: #38121F;
+}
+footer{
+    height: 70vh;
+    background-color: #e2e2e2;
+}
+.UpperOne{
+    background-color: #3812;
+    display: flex;
+    flex-direction: row;
+}
+.left-side{
+    width: 33%;
+    padding-left: 20px;
+}
+.brand-name{
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+.slogan{
+    font-size: 16px;
+    color: rgb(238, 126, 86);
+    margin-top: 0;
+}
+.cyle-buttons{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: 30px;
+}
+.left-side-buttons-cycle, .left-side-buttons-cycle-1{
+    width: 40px;
+    height: 40px;
+    border: 1px solid black;
+    background-color: transparent;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.left-side-buttons-cycle-1{
+    color: white;
+    background-color: rgb(238, 126, 86);
+    border: none;
+}
+.follow-up{
+    font-size: 12px;
+    font-weight: bold;
+}
+.middle-side{
+    width: 33%;
+    margin-top: 20px;
+}
+.footer-top-menu-buttons, .footer-top-menu-buttons-1{
+    background-color: transparent;
+    border: none;
+    font-weight: bold;
+    gap: 10px;
+    cursor: pointer;
+}
+.footer-top-menu-buttons-1{
+    color: rgb(238, 126, 86);
+}
+.footer-top-menu-title{
+    margin-top: 50px;
+}
+.About-Us{
+    font-weight: bold;
+    font-size: 20px;
+}
+.footer-top-menu-title2{
+    font-size: 10px;
+    width: 300px;
+}
+.right-side{
+    width: 33%;
+    margin-top: 70px;
+}
+.call{
+    font-size: 18px;
+    font-weight: bold;
+}
+.contact{
+    font-size: 15px;
+    margin-top: 5px;
+}
+.google-maps{
+    background: url(google-map.jpeg);
+    width: 100%;
+    height: 40vh;
+}
+.mobile-buttons-side-bar{
+    width: 250px;
+    height: 100%;
+    margin-top: 20px;
+    padding-top: 60px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+.mobile-only {
+    display: none;
+  }
+  .mobile-menu {
+    position: fixed;
+    top: 0;
+    left: -500px;
+    width: 500px;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(6px);
+    display: flex;
+    flex-direction: column;
+    transition: left 0.3s ease;
+  }
+  .xvv, .xvv0{
+    text-align: left;
+    padding: 12px;
+    background-color: white;
+    border: none;
+    color: #38121F;
+  }
+  .xvv0{
+    margin-bottom: 90px;
+  }
+  .mobile-menu.active {
+    left: 0;
+  }
+  .colors0{
+    width: 130px;
+    border-radius: 25px;
+    background-color: #38121F;
+    color: #faf8f8;
+    padding: 9px 16px;
+    margin-left: 10px;
+    
+}
+
+/* ============= Responsive for phone =================== */
+
+@media (max-width: 600px) {
+
+    /* ===== GENERAL ===== */
+    body {
+      overflow-x: hidden;
+    }
+  
+    h1 {
+      font-size: 42px;
+    }
+  
+    .container {
+      width: 100%;
+    }
+  
+    .xv{
+        display: none;
+    }
+
+  
+    .text-lines {
+      margin-top: 60vh;
+      padding: 10px;
+    }
+
+    .photo-more-life{
+        display: none;
+    }
+    .steps3-4steps{
+        font-size: 30px;
+    }
+    .Signup-form{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 100vh;
+    }
+    .Signup-part1{
+        width: 100%;
+    }
+    .Signup-part2{
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    .Signup-Prepare{
+        width: 90%;
+    }
+    .Signup-part2-p1, .Signup-part2-p2, .Signup-part2-p3{
+        width: 90%;
+        align-items: center;
+        margin-left: 50px;
+    }
+    .Signup-part2-p3{
+        margin-top: 60px;
+    }
+    .Signup-photo{
+        width: 89%;
+        height: 50vh;
+    }
+    .Happy-pets-part2-p2{
+        width: 290px;
+    }
+    .Read-Our-life-sideUpAl-P2{
+        width: 100px;
+    }
+    .Ensuring{
+        height: 100vh;
+    }
+    .Read-Our-part2{
+        justify-content: center;
+    }
+
+  
+    /* ===== SPLIT SECTIONS STACK ===== */
+    .more-time,
+    .Signup-form,
+    .Ensuring-texts,
+    .Happy-pets,
+    .Read-Our-part2,
+    .UpperOne {
+      flex-direction: column;
+    }
+  
+    /* ===== FULL WIDTH ELEMENTS ===== */
+    .photo-more-life,
+    .photo-more-life2,
+    .right-side-more-life,
+    .Signup-part1,
+    .Signup-part2,
+    .Read-Our-photo,
+    .Read-Our-life-side,
+    .left-side,
+    .middle-side,
+    .right-side,
+    .Ensuring {
+      width: 100%;
+      height: auto;
+    }
+    /* ========== BACKGROUND PHOTO ============ */
+    .photo-more-life2{
+        display: none;
+    }
+    .PhotoBG{
+        margin-top: 30px;
+    }
+    .mobile-only {
+        display: block;
+        border: none;
+        flex-direction: column;
+        border-top: 1px solid black; 
+        width: 97%;
+        margin-top: 20px;
+        margin-bottom: 0;
+    }
+  
+    /* ===== REMOVE BIG PADDINGS ===== */
+    .right-side-more-life-child {
+      padding: 20px;
+    }
+    /* ======== STEP4 ========== */
+
+    .Signup-part2{
+        margin-bottom: 30px;
+    }
+  
+    /* ===== TEXT WIDTH FIX ===== */
+    .right-side-more-life-p1,
+    .right-side-more-life-p2,
+    .para1,
+    .para2,
+    .para3,
+    .Read-Our-life-sideUpAl-P2,
+    .Read-Our-life-sideUpBl-P2 {
+      width: 80%;
+    }
+  
+    /* ===== ENSURING CARDS ===== */
+    .Ensuring-texts-1,
+    .Ensuring-texts-2,
+    .Ensuring-texts-3 {
+      width: 100vw;
+      margin-bottom: 15px;
+      
+    }
+  
+    /* ===== HAPPY PETS ===== */
+    .Happy-pets-part1,
+    .Happy-pets-part2,
+    .Happy-pets-part3,
+    .Happy-pets-part4 {
+      width: 90%;
+      height: auto;
+    }
+  
+    /* ===== READ OUR ===== */
+    .Read-Our-life-sideUpB {
+      flex-direction: column;
+    }
+  
+    .Read-Our-life-sideUpBl,
+    .Read-Our-life-sideUpBr {
+      width: 100%;
+      height: auto;
+    }
+  
+    /* ===== DOG SECTION ===== */
+    .Dog-title {
+      font-size: 28px;
+    }
+  
+    /* ===== FOOTER ===== */
+    footer {
+      height: auto;
+    }
+    .left-side,
+    .middle-side,
+    .right-side{
+        margin-left: 30px;
+    }
+    .right-side{
+        margin-bottom: 60px;
+    }
+  
+    .google-maps {
+      height: 250px;
+    }
+    .menu-btn {
+        display: block;
+      }
+  }
+  
